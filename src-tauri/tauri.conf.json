@@ -1,0 +1,5 @@
+{"productName":"AeroPSP Hub","version":"0.2.0","identifier":"com.aeropsp.hub",
+"build":{"beforeDevCommand":"npm run dev","beforeBuildCommand":"npm run build","devUrl":"http://localhost:5173","frontendDist":"../dist"},
+"app":{"windows":[{"title":"AeroPSP Hub","width":1100,"height":720}],"security":{"csp":"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"}},
+"bundle":{"active":true,"targets":["nsis","msi"],"icon":["icons/32x32.png","icons/128x128.png","icons/icon.ico"]},
+"plugins":{"updater":{"pubkey":"COLE_SUA_CHAVE_PUBLICA","endpoints":["https://github.com/SEU_USUARIO/aeropsp-hub/releases/latest/download/latest.json"]}}}

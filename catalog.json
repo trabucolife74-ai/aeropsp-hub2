@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "exemplo-homebrew",
+      "title": "Exemplo (substitua)",
+      "description": "Homebrew com distribuição autorizada",
+      "license": "MIT",
+      "file": "exemplo.zip",
+      "url": "https://example.com/exemplo.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

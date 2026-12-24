@@ -1,0 +1,4 @@
+{"name":"aeropsp-hub","version":"0.2.0","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"tsc --noEmit && vite build","tauri":"tauri"},
+"dependencies":{"@tauri-apps/api":"^2","@tauri-apps/plugin-dialog":"^2","@tauri-apps/plugin-updater":"^2"},
+"devDependencies":{"@tauri-apps/cli":"^2","typescript":"^5","vite":"^6"}}
